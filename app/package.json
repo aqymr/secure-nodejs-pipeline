@@ -1,0 +1,1 @@
+{"name":"secure-nodejs-pipeline","version":"1.0.0","main":"server.js","scripts":{"start":"node server.js","test":"node --check server.js"},"dependencies":{"express":"^4.18.3","dotenv":"^16.4.5"},"devDependencies":{}}
