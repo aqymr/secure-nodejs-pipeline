@@ -87,3 +87,5 @@ GitHub Actions runs on push and pull request to `main`:
 - Install dependencies
 - Check server syntax
 - Build Docker image
+
+## Security Update 
